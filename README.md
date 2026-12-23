@@ -1,3 +1,5 @@
+> **提交归属说明**：关于近期提交作者归属显示错误的致歉与修正，请见[公开说明 Issue #1](https://github.com/Lxyzc0927/Aurora-Piano-Studio-Architecture/issues/1)。
+
 # Aurora Piano Studio Architecture
 
 Aurora Piano Studio（暗室光河）是一个钢琴瀑布流播放器。线上前端目前运行在 [piano.shisanerliu.party](https://piano.shisanerliu.party/)，本仓库公开技术架构、数据流、接口契约和部署边界，前端视觉方案与私有实现继续独立维护。
